@@ -1,4 +1,6 @@
 pandas
+numpy<2
+pyarrow==18.1.0
 streamlit>=1.25,<1.31
 altair<5
 plotly
